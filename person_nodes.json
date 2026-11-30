@@ -10237,8 +10237,8 @@
     "start": 1557,
     "end": 1557,
     "location": "l237",
-    "starting_loc_x": null,
-    "starting_loc_y": null,
+    "starting_loc_x": 0,
+    "starting_loc_y": 2,
     "colorSchedule": [
       [
         "#ffb29b",
@@ -16926,8 +16926,8 @@
     "start": 1556,
     "end": 1563,
     "location": "l236",
-    "starting_loc_x": 0,
-    "starting_loc_y": 2,
+    "starting_loc_x": null,
+    "starting_loc_y": null,
     "colorSchedule": [
       [
         "#ffb29b",
@@ -23487,14 +23487,6 @@
     "end": 1533
   },
   {
-    "id": "p17872",
-    "name": "Diego de Mendoza",
-    "count": 0,
-    "radius": 10,
-    "start": 1552,
-    "end": 1552
-  },
-  {
     "id": "p17873",
     "name": "Dietmar Fuhrmann",
     "count": 0,
@@ -23549,14 +23541,6 @@
     "radius": 10,
     "start": 1567,
     "end": 1567
-  },
-  {
-    "id": "p18067",
-    "name": "Jakob Held von Tiefenau",
-    "count": 0,
-    "radius": 10,
-    "start": 1545,
-    "end": 1545
   },
   {
     "id": "p18113",
@@ -24644,7 +24628,7 @@
     "count": 0,
     "radius": 10,
     "start": 1556,
-    "end": 1557
+    "end": 1556
   },
   {
     "id": "p4715",
@@ -25780,7 +25764,7 @@
     "count": 0,
     "radius": 10,
     "start": 1563,
-    "end": 1575
+    "end": 1574
   },
   {
     "id": "p7495",
