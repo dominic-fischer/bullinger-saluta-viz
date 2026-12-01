@@ -1,3 +1,5 @@
+## Leveraging Triadic Regards to Detect Social Networks in Heinrich Bullinger's 16th Century Letter Correspondence
+
 A dynamic visualisation of the social networks found in Swiss Reformer Heinrich Bullinger's correspondence, accessible [here](https://dominic-fischer.github.io/bullinger-saluta-viz/).[^1]
 
 It is based on the letter corpus digitised as part of the **Bullinger Digital** project ([website](https://www.bullinger-digital.ch/index.html), [repo](https://github.com/bullinger-digital)). In the letters, sentences containing regards are marked, and these are used to infer the social networks surrounding Bullinger.
