@@ -1,5 +1,5 @@
 {
-  "name": "bullinger-regards-viz",
+  "name": "bullinger-saluta-viz",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -18,5 +18,5 @@
   "dependencies": {
     "d3": "^7.9.0"
   },
-  "homepage": "https://dominic-fischer.github.io/bullinger-regards-viz/"
+  "homepage": "https://dominic-fischer.github.io/bullinger-saluta-viz/"
 }
