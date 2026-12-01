@@ -44,7 +44,6 @@ Note that we do **not do any filtering**: all edges and every person appearing i
 
 <br>
 
----
 
 [^1]: The visualisation is inspired by https://github.com/davidnmora/d3-dynamic-graph.
 
