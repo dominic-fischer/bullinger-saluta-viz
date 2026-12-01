@@ -1,4 +1,4 @@
-A dynamic visualisation of the social networks found in Swiss Reformer Heinrich Bullinger's correspondence, accessible [here](https://dominic-fischer.github.io/dynamic-graph/).
+A dynamic visualisation of the social networks found in Swiss Reformer Heinrich Bullinger's correspondence, accessible [here](https://dominic-fischer.github.io/bullinger-regards-viz/).
 
 It is based on the letter corpus digitised as part of the **Bullinger Digital** project ([website](https://www.bullinger-digital.ch/index.html), [repo](https://github.com/bullinger-digital)). In the letters, sentences containing regards are marked, and these are used to infer the social networks surrounding Bullinger. For a more detailed description of how these data were processed to produce this visualisation, see [here](https://github.com/dominic-fischer/bullinger-saluta).
 
